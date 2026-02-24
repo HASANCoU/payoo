@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Payoo | Login</title>
 
-    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
 
     <!-- DaisyUL + Tailwind -->
     <link
@@ -33,14 +33,34 @@
     />
 
     <style>
-        *{
-            font-family: "Outfit", sans-serif;
-        }
+      * {
+        font-family: "Outfit", sans-serif;
+      }
     </style>
   </head>
 
   <body class="min-h-screen max-w-md mx-auto bg-base-200">
-    <h1>Hello World</h1>
-    
+    <div class="logo max-w-[200px] mx-auto pt-32">
+      <img src="./assets/Logo-full.png" alt="Full Logo" />
+    </div>
+
+    <div class="form mt-10">
+      <div class="card bg-base-100 w-full max-w-sm shrink-0 mx-auto shadow rounded-2xl">
+        <div class="card-body">
+          <fieldset class="fieldset">
+            <label class="label text-neutral font-medium">Mobile Number</label>
+            <input id="input-number" type="text" maxlength="11" class="input bg-base-200 rounded-2xl" placeholder="Enter Your Number" />
+
+            <br>
+
+            <label class="label text-neutral font-medium">4 Digit Pin</label>
+            <input id="input-pin" type="password" maxlength="4" class="input bg-base-200 rounded-2xl" placeholder="Enter 4 Digit Pin" />
+            <button id="login-btn" class="btn btn-primary mt-4  rounded-full">Login</button>
+          </fieldset>
+        </div>
+      </div>
+    </div>
+
+    <script src="./scripts/login.js"></script>
   </body>
 </html>
